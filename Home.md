@@ -1,4 +1,4 @@
-![Calculator ](https://github.com/Techgeeko/Calculator_App/commit/dba3425cbd1d59514cc7a8a5266f681f0d3a907a)
+![Calculator ](https://github.com/Techgeeko/Calculator_App/blob/dba3425cbd1d59514cc7a8a5266f681f0d3a907a/Calculator.PNG)
 
 # Calculator App
 This is a simple calculator app created using the Kivy framework in Python.
