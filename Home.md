@@ -1,4 +1,4 @@
-![Calculator ](http://eggnetwork.unaux.com/wp-content/uploads/2023/04/Calculator.png)
+![Calculator ](https://github.com/Techgeeko/Calculator_App/commit/dba3425cbd1d59514cc7a8a5266f681f0d3a907a)
 
 # Calculator App
 This is a simple calculator app created using the Kivy framework in Python.
