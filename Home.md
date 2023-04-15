@@ -1,4 +1,4 @@
-![Calculator ](https://drive.google.com/file/d/1h83hLPNFoJbBc6nBQ76ZOThz9WEsSBMQ/view?usp=sharing)
+![Calculator ](http://eggnetwork.unaux.com/wp-content/uploads/2023/04/Calculator.png)
 
 # Calculator App
 This is a simple calculator app created using the Kivy framework in Python.
